@@ -1,0 +1,6 @@
+print("Hello World")
+print("Teste")
+print("Bom dia!")
+print("Quais os mandamentos da bíblia?")
+print("Qual a taxa ddo dólar hoje?")
+print ("Qual PMPF do AM a partir de 16 de novembro de 2016 para AEHC?")
