@@ -1,5 +1,5 @@
-from minhas_funcoes import saudar_aniversario, calcular_media
-from minhas_funcoes import *
+from Aulas.minhas_funcoes import saudar_aniversario, calcular_media
+from Aulas.minhas_funcoes import *
 
 #aniversariante = input ("Digite o nome do aniversariante:")
 #ano_nascimento = int (input (f"{aniversariante} digite o ano que você nasceu:"))
